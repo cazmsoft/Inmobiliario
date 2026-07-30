@@ -1,0 +1,23 @@
+# === ARCHIVOS DE ENTORNO Y CREDENCIALES ===
+.env
+*.env
+
+# === BACKEND (DJANGO) ===
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+db.sqlite3
+/backend/media/
+/backend/staticfiles/
+
+# === MOBILE (REACT) ===
+node_modules/
+.expo/
+/mobile/ios/build/
+/mobile/android/app/build/
+
+# === EDITORES ===
+.DS_Store
+.vscode/
+.idea/
